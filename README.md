@@ -1,3 +1,6 @@
+<p align="center"><img src="assets/banner.svg" alt="varelaia — Varela Insights" width="100%"></p>
+<p align="center">[![Sitio](https://img.shields.io/badge/varelainsights.com-22c55e?style=flat-square)](https://www.varelainsights.com/) [![Blog](https://img.shields.io/badge/blog-GEO%20%2F%20AEO-6aa0ff?style=flat-square)](https://www.varelainsights.com/blog/)</p>
+
 # Irving Varela — Varela Insights
 
 Fundador y consultor principal de **[Varela Insights](https://www.varelainsights.com/)**, agencia de automatización con IA en Monterrey, México. Certificado **CPMAI** (PMI). Especialidad: **GEO/AEO** (que la IA cite tu negocio), agentes de IA en producción y automatización de operaciones para PYMEs.
