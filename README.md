@@ -1,5 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="varelaia — Varela Insights" width="100%"></p>
-<p align="center">[![Sitio](https://img.shields.io/badge/varelainsights.com-22c55e?style=flat-square)](https://www.varelainsights.com/) [![Blog](https://img.shields.io/badge/blog-GEO%20%2F%20AEO-6aa0ff?style=flat-square)](https://www.varelainsights.com/blog/)</p>
+<p align="center">
+  <a href="https://www.varelainsights.com/"><img src="https://img.shields.io/badge/varelainsights.com-22c55e?style=flat-square" alt="Sitio"></a>
+  <a href="https://www.varelainsights.com/blog/"><img src="https://img.shields.io/badge/blog-GEO%20%2F%20AEO-6aa0ff?style=flat-square" alt="Blog"></a>
+</p>
 
 # Irving Varela — Varela Insights
 
