@@ -10,6 +10,12 @@ Fundador y consultor principal de **[Varela Insights](https://www.varelainsights
 
 Founder & chief AI consultant at **[Varela Insights](https://www.varelainsights.com/)**, an AI automation agency in Monterrey, Mexico. **CPMAI**-certified (PMI). Focus: **GEO/AEO** (getting AI engines to cite your business), production AI agents, and operations automation for SMBs.
 
+## Empezar con una terminal de IA
+
+- **Windows con Ubuntu:** empieza por la [guía WSL2](https://github.com/varelaia/ubuntu-wsl2-guide).
+- **Linux o macOS:** elige [Claude](https://github.com/varelaia/Claude-Installer), [Antigravity](https://github.com/varelaia/antigravity-installer) o [GLM con Z.ai](https://github.com/varelaia/glm-cli). Para Codex consulta [la guía de OpenAI](https://developers.openai.com/codex/cli/).
+- **Skills:** instala el [catálogo público](https://github.com/varelaia/claude-skills-public) en la cuenta donde usas la terminal.
+
 ## 🔧 Herramientas / Tools
 
 | Repo | Qué hace |
@@ -17,7 +23,7 @@ Founder & chief AI consultant at **[Varela Insights](https://www.varelainsights.
 | [Claude-Installer](https://github.com/varelaia/Claude-Installer) | Instalador y guía de Claude Code para Linux, macOS y Windows (ES/EN) |
 | [antigravity-installer](https://github.com/varelaia/antigravity-installer) | Google Antigravity CLI + CLIs de IA sin sudo (macOS/Linux/WSL/Windows) |
 | [glm-cli](https://github.com/varelaia/glm-cli) | GLM de Z.ai como motor alterno de Claude Code (flat-rate) |
-| [claude-skills-public](https://github.com/varelaia/claude-skills-public) | Skills de razonamiento para Claude Code: premortem, refutar, lean, decision-matrix |
+| [claude-skills-public](https://github.com/varelaia/claude-skills-public) | Catálogo de 17 skills de razonamiento en español para Claude Code, Codex y Antigravity |
 | [bsod-forensics](https://github.com/varelaia/bsod-forensics) | Encuentra el driver exacto detrás de un BSOD de Windows en minutos (WinDbg) |
 
 ## 📚 Metodologías / Methodologies
